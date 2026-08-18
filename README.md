@@ -1,6 +1,8 @@
+
+
 # flutter_rabbitmq
 
-A new Flutter application.
+A Flutter application that communicates with RabbitMQ using `dart_amqp`.
 
 ## Getting Started
 
